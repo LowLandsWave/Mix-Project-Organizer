@@ -25,3 +25,10 @@ No external helper, Python, personal audio, templates, settings or credentials a
 The downloadable Add On is in **Releases**, not GitHub's automatically generated source archives. Tested on macOS; verification on a second Mac is still pending.
 
 Independent community project by LowLandsWave; not an official Universal Audio product.
+
+
+## Optional next step: Mix Gain Assistant
+
+Starting with v4.1.0, choose the next action under **After project creation**: open the timeline, open [Mix Gain Assistant](https://github.com/LowLandsWave/Mix-Gain-Assistant/releases/latest), or open it and automatically analyze the new session using Auto Balance (LUFS), with a −6 dBTP target. No gain corrections are applied automatically. You may remember the choice for future projects. Both Add Ons remain independently usable.
+
+New projects now use the current LUNA dashboard save location unless you choose another folder.
