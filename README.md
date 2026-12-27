@@ -1,34 +1,44 @@
-# Mix Project Organizer for LUNA
+<p align="center">
+  <img src="icon.png" alt="Mix Project Organizer icon" width="128">
+</p>
 
-Organize your multitrack audio into a mix project based on your LUNA templates.
+<h1 align="center">Mix Project Organizer</h1>
+<p align="center">Prepare your mix session from your own LUNA templates.</p>
+<p align="center"><b>LowLandsWave · LUNA Add Ons</b> · Workflow · Utility</p>
+<p align="center"><a href="https://github.com/LowLandsWave/Mix-Project-Organizer/releases/latest"><b>Download latest release</b></a> · <a href="https://github.com/LowLandsWave/Mix-Project-Organizer/issues">Report an issue</a></p>
 
-## Download and install (macOS)
-
-**[Download the latest release](https://github.com/LowLandsWave/Mix-Project-Organizer/releases/latest)**
-
-Requires Universal Audio LUNA 3.1.4 or newer on macOS.
-
-1. Download the `.lunaaddon` file from the release Assets and open it with LUNA. Alternatively, in LUNA go to **Settings > Add Ons > Import** and enter this repository URL: `https://github.com/LowLandsWave/Mix-Project-Organizer`.
-2. Confirm installation and open Mix Project Organizer from LUNA Home.
-3. Choose a template or the built-in Basic Mix Template, add audio files, review their assignments and create your mix project.
+---
 
 ## Features
 
-- Template-based folder structure and colors, automatic track assignment and local learning.
-- Drag-and-drop, collapsible track groups, custom folders and audio preview.
-- Hide folders that are not intended for audio assignment, without removing their routing or effects.
+- Import and audition local audio files using a waveform preview.
+- Automatically suggest instrument and vocal categories; drag tracks to collapsible folders.
+- Use your own registered LUNA template or the built-in Basic Mix Template.
+- Add custom folders, hide unsuitable destinations, prune unused groups and inherit template track colors.
+- Create and open the new project in the LUNA dashboard’s default save folder; optionally continue with Mix Gain Assistant.
 
-## Distribution
+## Installation
 
-No external helper, Python, personal audio, templates, settings or credentials are bundled. The built-in Basic Mix Template does not require external plug-ins; native templates may require locally installed and authorized plug-ins. The LUNA Builder SDK license and notices are included in the installer.
+1. Download the `Mix-Project-Organizer-4.3.1.lunaaddon` file from the [latest release](https://github.com/LowLandsWave/Mix-Project-Organizer/releases/latest).
+2. Open it with Universal Audio LUNA and confirm installation or replacement.
+3. Start the add-on as described below.
 
-The downloadable Add On is in **Releases**, not GitHub's automatically generated source archives. Tested on macOS; verification on a second Mac is still pending.
+**Requirements:** LUNA 3.1.4 or newer. Tested on macOS only. No external helper or server is required. Updating an add-on can reset locally saved add-on preferences.
 
-Independent community project by LowLandsWave; not an official Universal Audio product.
+## Workflow
 
+1. Open Mix Project Organizer from LUNA Home or the Add Ons Browser.
+2. Choose a template, add local audio files and review the folder assignments.
+3. Click Create mix project, review the plan, and create the project.
 
-## Optional next step: Mix Gain Assistant
+## Current release · 4.3.1
 
-Starting with v4.1.0, choose the next action under **After project creation**: open the timeline, open [Mix Gain Assistant](https://github.com/LowLandsWave/Mix-Gain-Assistant/releases/latest), or open it and automatically analyze the new session using Auto Balance (LUFS), with a −6 dBTP target. No gain corrections are applied automatically. You may remember the choice for future projects. Both Add Ons remain independently usable.
+Waveform audition, streamlined project creation, shared console styling and a new original icon.
 
-New projects now use the current LUNA dashboard save location unless you choose another folder.
+All audio and project processing occurs locally. Review changes and keep a project backup before applying processing. This independent add-on is not affiliated with or endorsed by Universal Audio.
+
+## The LowLandsWave LUNA collection
+
+[Mix Gain Assistant](https://github.com/LowLandsWave/Mix-Gain-Assistant) · [Send Mixer](https://github.com/LowLandsWave/Send-Mixer)
+
+---
