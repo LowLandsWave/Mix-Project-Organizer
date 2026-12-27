@@ -9,6 +9,8 @@
 
 ---
 
+Mix Project Organizer helps you organize, audition and categorize audio files, then create a LUNA mixing project using your own template or the built-in Basic Mix Template.
+
 ## Features
 
 - Import and audition local audio files using a waveform preview.
